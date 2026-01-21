@@ -1,0 +1,13 @@
+{
+  "name": "voxer-scraping",
+  "version": "1.0.0",
+  "description": "Voxer-to-spreadsheet Google Apps Script and tests",
+  "private": true,
+  "scripts": {
+    "test": "node test/api-test.js",
+    "test:api": "node test/api-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
